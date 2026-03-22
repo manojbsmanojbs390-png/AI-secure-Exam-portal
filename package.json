@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@tensorflow-models/blazeface": "^0.1.0",
+    "@tensorflow/tfjs": "^4.22.0",
+    "axios": "^1.13.6",
+    "lucide-react": "^0.577.0",
+    "react-router-dom": "^7.13.1"
+  }
+}
